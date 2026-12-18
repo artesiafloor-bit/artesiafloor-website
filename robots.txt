@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+
+# Explicitly permit OpenAI's search crawler. Training crawler policy is unchanged.
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://artesiafloor.com/sitemap.xml
